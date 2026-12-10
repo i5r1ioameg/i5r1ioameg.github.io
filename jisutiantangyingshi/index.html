@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极速天堂影视免费观看电影电视剧_高清影视在线播放平台_极速天堂影视资源推荐</title>
+<meta name="description" content="极速天堂影视免费观看电影电视剧，提供高清影视在线播放与最新剧集资源推荐，覆盖热门电影、热播电视剧、动漫综艺，界面清爽加载迅速，随时随地畅享观影体验。">
+<meta name="keywords" content="极速天堂影视,免费观看电影,免费观看电视剧,高清影视在线播放,影视资源推荐">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.jisutiantang.example/">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1e88a8;
+  --accent:#f2a63b;
+  --ink:#1b2733;
+  --ink-2:#4a5a6a;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e9e6b;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,61,92,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section.alt{background:#fff}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;
+  color:var(--brand-2);background:rgba(30,136,168,.1);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600;
+}
+.center{text-align:center}
+.lead{max-width:760px;margin:0 auto 2rem;text-align:center;font-size:1.02rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,61,92,.97);
+  backdrop-filter:blur(8px);
+  box-shadow:0 2px 14px rgba(15,61,92,.18);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:#fff}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+}
+.nav-links{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.nav-links a{
+  color:#dcecf5;font-size:.92rem;padding:.5rem .75rem;border-radius:8px;
+  display:inline-block;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:rgba(255,255,255,.12);color:#fff;text-decoration:none;outline:none;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:9px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 88% -8%,rgba(30,136,168,.35),transparent 60%),
+    linear-gradient(160deg,#0f3d5c 0%,#124e70 55%,#166178 100%);
+  color:#eaf4fa;
+  padding:clamp(2.8rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;bottom:-140px;width:340px;height:340px;
+  border-radius:50%;background:radial-gradient(circle,rgba(242,166,59,.28),transparent 65%);
+}
+.hero h1{color:#fff;margin-bottom:.55rem}
+.hero p{color:#cfe4ee;max-width:660px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1b2733}
+.btn-primary:hover{background:#ffb955;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:1rem;margin-top:2.4rem;max-width:720px;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#bcd8e6}
+
+/* search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 260px;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.95rem;color:var(--ink);
+  width:100%;font-family:inherit;padding:.3rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:-.6rem 0 1.4rem}
+.filter-note b{color:var(--brand-2)}
+
+/* cards */
+.grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,61,92,.14);border-color:#c7dae5}
+.card:focus-within{border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/9;background:#dbe7ee;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,61,92,.88);
+  color:#fff;font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.score{
+  position:absolute;right:.6rem;bottom:.6rem;background:var(--accent);color:#1b2733;
+  font-weight:800;font-size:.8rem;padding:.2rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.88rem;flex:1}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:#6a7d8c}
+.card-meta span{background:var(--bg);border-radius:6px;padding:.12rem .5rem}
+
+/* interactions */
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.liked{color:#d1495b;border-color:#f2b8c0;background:#fdf1f3}
+.act.saved{color:var(--ok);border-color:#bfe3cf;background:#effaf3}
+
+/* articles */
+.article-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.post:hover{border-color:#c7dae5;transform:translateY(-3px)}
+.post h3{font-size:1.08rem}
+.post p{font-size:.92rem}
+.post .meta{font-size:.78rem;color:#7b8c9a}
+.post .meta b{color:var(--brand-2);font-weight:600}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.85rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f6fafc}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-3px}
+.faq-q .chev{transition:transform .25s;color:var(--brand-2);font-size:.9rem;flex:none}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;font-size:.92rem}
+
+/* comments */
+.comment-list{display:grid;gap:1rem;margin-bottom:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.15rem;display:flex;gap:.9rem;
+}
+.avatar{
+  width:42px;height:42px;flex:none;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.comment-body{font-size:.9rem}
+.comment-body .who{font-weight:700;color:var(--brand);font-size:.92rem}
+.comment-body time{font-size:.76rem;color:#8a9aa8;margin-left:.5rem}
+.comment-body p{margin:.2rem 0 0;font-size:.9rem}
+.show-more{
+  background:#fff;border:1px dashed var(--line);color:var(--brand-2);
+  border-radius:10px;padding:.6rem 1.2rem;cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+.show-more:hover{border-color:var(--brand-2);background:#f6fafc}
+
+/* footer */
+.site-footer{
+  background:#0c3249;color:#b9d2df;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;
+}
+.footer-grid{
+  display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a7c4d3}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#a7c4d3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;
+  font-size:.8rem;color:#8fb0c2;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(15,61,92,.3);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+.hidden{display:none !important}
+
+@media (max-width:1024px){
+  .hero-stats{max-width:100%}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;align-items:stretch;
+    position:absolute;left:0;right:0;top:100%;
+    background:#0f3d5c;padding:.6rem 4vw 1rem;gap:.15rem;
+    box-shadow:0 12px 24px rgba(0,0,0,.2);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .hero{padding-top:2.4rem}
+  .grid{grid-template-columns:1fr}
+  .toolbar{padding:.8rem}
+  .footer-bottom{flex-direction:column}
+}
+@media (min-width:769px) and (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="极速天堂影视首页">
+      <span class="logo-mark" aria-hidden="true">极</span>
+      极速天堂影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#recommend">精选片单</a></li>
+        <li><a href="#category">分类速览</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="eyebrow">高清影视在线播放 · 随时随地畅看</span>
+      <h1 id="heroTitle">极速天堂影视：免费观看电影电视剧的高清在线播放平台</h1>
+      <p>极速天堂影视专注为观众整理优质影视资源，覆盖院线电影、热播电视剧、动漫与综艺。页面加载迅速、分类清晰，帮助你在碎片时间里快速找到想看的作品，享受流畅稳定的免费观看电影电视剧体验。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#recommend">浏览精选片单</a>
+        <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>5 大</b><span>影视分类体系</span></div>
+        <div class="stat"><b>1200+</b><span>精选片单条目</span></div>
+        <div class="stat"><b>每日</b><span>资讯与更新提醒</span></div>
+        <div class="stat"><b>多端</b><span>手机电脑自适应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOMMEND -->
+  <section class="section" id="recommend" aria-labelledby="recTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="recTitle">本周值得关注的电影与电视剧</h2>
+        <p class="lead">下面这些作品来自极速天堂影视的编辑推荐，题材覆盖剧情、悬疑、现实题材与科幻想象，适合不同口味的观众在家慢慢挑、细细看。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索影片或剧集</label>
+          <input type="search" id="searchInput" placeholder="输入片名、类型或关键词，例如：悬疑、家庭、科幻">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagFilters" aria-label="类型筛选">
+          <button class="tag active" type="button" data-tag="全部">全部</button>
+          <button class="tag" type="button" data-tag="电影">电影</button>
+          <button class="tag" type="button" data-tag="电视剧">电视剧</button>
+          <button class="tag" type="button" data-tag="悬疑">悬疑</button>
+          <button class="tag" type="button" data-tag="现实">现实</button>
+          <button class="tag" type="button" data-tag="科幻">科幻</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示 <b id="countNum">6</b> 部作品，可用于了解极速天堂影视的片单组织方式。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="电影 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视推荐悬疑电影《雾港回声》的影院氛围画面" loading="lazy">
+            <span class="badge">电影 · 悬疑</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>一桩港口旧案牵出多重视角，导演用克制的镜头语言把悬疑感一层层铺开，适合喜欢推理与人物心理的观众在安静的夜晚慢慢品味。</p>
+            <div class="card-meta"><span>2025</span><span>悬疑</span><span>128 分钟</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">128</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 现实">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视现实题材电视剧《长街灯火》的城市夜景画面" loading="lazy">
+            <span class="badge">电视剧 · 现实</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>围绕老城区一条街道上的普通家庭展开，节奏不急不躁，把邻里关系与生活压力讲得真实可信，是免费观看电视剧时很有共鸣的一部。</p>
+            <div class="card-meta"><span>2025</span><span>现实</span><span>36 集</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">96</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视科幻电影《星轨之外》的太空星轨视觉画面" loading="lazy">
+            <span class="badge">电影 · 科幻</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p>以近未来航天计划为背景，把技术想象与家庭选择放在同一条叙事线上，画面质感突出，适合喜欢大银幕体验的观众。</p>
+            <div class="card-meta"><span>2024</span><span>科幻</span><span>141 分钟</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">203</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视悬疑电视剧《无声证词》的暗调影像画面" loading="lazy">
+            <span class="badge">电视剧 · 悬疑</span>
+            <span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>以法医与调查员的双线视角推进，每集留出一个小悬念，适合追更型观众。剧集信息在极速天堂影视中按集整理，方便按顺序观看。</p>
+            <div class="card-meta"><span>2025</span><span>悬疑</span><span>24 集</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">167</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 现实">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视现实题材电影《山路弯弯》的山间公路画面" loading="lazy">
+            <span class="badge">电影 · 现实</span>
+            <span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>山路弯弯</h3>
+            <p>讲述乡村教师与一群孩子的日常，镜头朴素、对白自然。影片没有刻意煽情，却在细节里积累出情感重量，适合家庭一起观看。</p>
+            <div class="card-meta"><span>2024</span><span>现实</span><span>112 分钟</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">142</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电视剧 电影 现实">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=800&q=70" alt="极速天堂影视都市剧集《晨光便利店》的清晨街景画面" loading="lazy">
+            <span class="badge">剧集 · 都市</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>晨光便利店</h3>
+            <p>以一家二十四小时便利店为中心，串联起不同职业、不同年龄的客人故事。每一集独立成篇又互相照应，适合碎片时间观看。</p>
+            <div class="card-meta"><span>2025</span><span>都市</span><span>20 集</span></div>
+            <div class="actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♡ <span class="likeNum">118</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY -->
+  <section class="section alt" id="category" aria-labelledby="catTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">分类速览</span>
+        <h2 id="catTitle">按题材与形式找到想看的作品</h2>
+        <p class="lead">极速天堂影视把内容分成电影、电视剧、动漫、综艺与纪录片五大方向，每一类再按题材细分，帮助观众在免费观看电影电视剧时少走弯路。</p>
+      </div>
+      <div class="article-grid">
+        <div class="post">
+          <h3>院线电影与网络电影</h3>
+          <p>电影板块侧重完整叙事与视听体验，涵盖剧情、悬疑、科幻、喜剧与家庭题材。极速天堂影视在条目页会标注片长、年份与主要类型，便于观众按时间安排选择。</p>
+          <p class="meta"><b>适合</b> 周末整块时间 · 家庭共赏</p>
+        </div>
+        <div class="post">
+          <h3>热播电视剧与短剧</h3>
+          <p>电视剧板块按集组织，长剧与短剧分开呈现。追更型观众可以按更新顺序浏览，喜欢一口气看完的观众则可以先看完整季信息，再决定观看节奏。</p>
+          <p class="meta"><b>适合</b> 通勤碎片 · 晚间追更</p>
+        </div>
+        <div class="post">
+          <h3>动漫与综艺</h3>
+          <p>动漫覆盖热血、日常与奇幻方向，综艺以轻松陪伴为主。两类内容节奏明快，适合在用餐或休息时播放，页面同样提供清晰的类型标签。</p>
+          <p class="meta"><b>适合</b> 轻松陪伴 · 放松心情</p>
+        </div>
+        <div class="post">
+          <h3>纪录片与人文影像</h3>
+          <p>纪录片板块关注自然、城市与手艺人的日常，画面安静、信息密度高。极速天堂影视会为纪录片补充主题说明，方便观众快速判断是否合口味。</p>
+          <p class="meta"><b>适合</b> 深度观看 · 知识拓展</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">让免费观看电影电视剧更省心的几个习惯</h2>
+        <p class="lead">好的观影体验不只取决于片源，也和设备、时间安排、观看顺序有关。下面这些经验来自长期使用极速天堂影视的观众反馈，供你参考。</p>
+      </div>
+      <div class="article-grid">
+        <div class="post">
+          <h3>先定类型，再挑片名</h3>
+          <p>面对大量片单时，先确定今晚想看的是烧脑悬疑还是轻松日常，再用类型筛选缩小范围。极速天堂影视的标签体系就是为这个习惯设计的，筛选后剩下的条目通常更容易做决定。</p>
+        </div>
+        <div class="post">
+          <h3>用固定时段追长剧</h3>
+          <p>长剧集数多，最怕看到一半断掉。建议给自己设定固定时段，比如每晚两集，既能保持剧情连贯，也不会影响休息。剧集条目页会展示总集数，方便提前规划。</p>
+        </div>
+        <div class="post">
+          <h3>注意屏幕与光线</h3>
+          <p>夜间观看时适当调低屏幕亮度，保持环境有微弱光源，能明显减轻眼睛疲劳。手机观看建议开启护眼模式，长时间观看每隔一段时间起身活动一下。</p>
+        </div>
+        <div class="post">
+          <h3>善用收藏与回看</h3>
+          <p>看到感兴趣但暂时没时间的作品，先点收藏。极速天堂影视的收藏状态会保留在当前页面，下次回到片单时可以快速找回，避免重复搜索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">影视资讯</span>
+        <h2 id="newsTitle">近期影视动态与片单观察</h2>
+        <p class="lead">围绕极速天堂影视的片单更新与观众讨论，这里整理了几条近期值得留意的资讯，帮助你把握免费观看电影电视剧的节奏。</p>
+      </div>
+      <div class="article-grid">
+        <div class="post">
+          <h3>悬疑题材持续升温</h3>
+          <p>近几个月，悬疑类电影与剧集在片单中的点击占比明显上升。观众更偏爱节奏紧凑、线索清晰的作品，极速天堂影视也相应增加了悬疑分类的编辑推荐位。</p>
+          <p class="meta">2026 年 11 月 · <b>片单观察</b></p>
+        </div>
+        <div class="post">
+          <h3>现实题材口碑稳定</h3>
+          <p>聚焦普通生活的现实题材作品讨论度稳步提升，家庭、职场与乡土题材都有稳定受众。这类作品往往不靠强情节，而是靠细节与表演留住观众。</p>
+          <p class="meta">2026 年 11 月 · <b>观众反馈</b></p>
+        </div>
+        <div class="post">
+          <h3>短剧观看习惯变化</h3>
+          <p>单集时长较短的剧集在通勤场景中更受欢迎。极速天堂影视在剧集条目中补充了单集时长提示，方便观众判断能否在碎片时间里看完一集。</p>
+          <p class="meta">2026 年 10 月 · <b>使用习惯</b></p>
+        </div>
+        <div class="post">
+          <h3>纪录片受众扩大</h3>
+          <p>自然与人文类纪录片的观看人群正在变宽，年轻观众占比提升。安静、信息密度高的内容成为不少人睡前放松的选择，片单中也相应增加了相关推荐。</p>
+          <p class="meta">2026 年 10 月 · <b>内容趋势</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于极速天堂影视的常见疑问</h2>
+        <p class="lead">整理观众最常提出的几个问题，帮助你更快了解片单结构、观看方式与页面功能。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">极速天堂影视主要提供哪些内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面以电影、电视剧为主，同时包含动漫、综艺与纪录片方向的片单整理。每部作品都会标注类型、年份与基本时长信息，方便观众按需筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的电影或电视剧？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入片名或关键词，也可以点击类型标签进行筛选。两种方式可以配合使用，搜索结果会实时更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么用？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>收藏用于标记感兴趣但暂时没时间观看的作品，点赞则表达对作品的喜爱程度。两者都会在当前页面产生可见的状态变化，方便你回看自己的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上浏览体验如何？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航在小屏幕下自动折叠为菜单按钮，卡片会按屏幕宽度纵向排列，图片也会随容器缩放，不会出现横向滚动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单会持续更新吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>片单与资讯板块会按周期整理更新，编辑会结合近期讨论度与观众反馈调整推荐顺序，帮助大家更快发现值得一看的作品。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section alt" id="community" aria-labelledby="comTitle">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">观众互动</span>
+        <h2 id="comTitle">看看其他观众怎么说</h2>
+        <p class="lead">来自极速天堂影视观众的真实讨论，涉及选片思路、观看节奏与片单推荐。你也可以展开更多评论，了解不同观众的偏好。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="comment-body">
+            <span class="who">林间有风</span><time datetime="2026-11-28">2026-11-28</time>
+            <p>按类型筛选很好用，我一般先看悬疑，再在剩余条目里挑片长合适的，半小时就能定下当晚要看什么。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div class="comment-body">
+            <span class="who">周末放映室</span><time datetime="2026-11-26">2026-11-26</time>
+            <p>现实题材那几部值得慢慢看，尤其是家庭向的作品，适合和家人一起，看完还能聊一会儿。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div class="comment-body">
+            <span class="who">陈小满</span><time datetime="2026-11-24">2026-11-24</time>
+            <p>手机上看排版挺清爽，图片不会撑破屏幕，收藏按钮点一下就有颜色变化，体验比预想的好。</p>
+          </div>
+        </div>
+        <div class="comment hidden extra-comment">
+          <div class="avatar" aria-hidden="true">许</div>
+          <div class="comment-body">
+            <span class="who">许多多</span><time datetime="2026-11-22">2026-11-22</time>
+            <p>建议追长剧前先看总集数，我就是没注意一口气看到凌晨，第二天上班有点顶不住。</p>
+          </div>
+        </div>
+        <div class="comment hidden extra-comment">
+          <div class="avatar" aria-hidden="true">罗</div>
+          <div class="comment-body">
+            <span class="who">罗盘向北</span><time datetime="2026-11-20">2026-11-20</time>
+            <p>科幻那部画面很有质感，音效也扎实，用大屏看比手机更有氛围，推荐找一台电视。</p>
+          </div>
+        </div>
+      </div>
+      <button class="show-more" id="showMoreComments" type="button">展开更多评论（2）</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>极速天堂影视</h3>
+        <p>专注整理优质影视片单，提供免费观看电影电视剧的分类浏览与资讯参考，让每一次选片都更轻松。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#recommend">精选片单</a></li>
+          <li><a href="#category">分类速览</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#recommend">悬疑电影推荐</a></li>
+          <li><a href="#recommend">现实题材电视剧</a></li>
+          <li><a href="#recommend">科幻影片片单</a></li>
+          <li><a href="#recommend">都市短剧观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>本站内容以片单整理与资讯介绍为主，页面支持搜索、筛选、收藏与评论展开等功能，建议使用较新版本浏览器访问获得完整体验。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 极速天堂影视 · 高清影视在线播放资讯站</span>
+      <span>关键词：极速天堂影视 免费观看电影电视剧 高清影视资源推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 1900);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* like & save */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.likeNum');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢你的喜爱' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagFilters .tag'));
+  var countNum = document.getElementById('countNum');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var desc = card.querySelector('p').textContent.toLowerCase();
+      var tagsStr = (card.getAttribute('data-tags') || '').toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || desc.indexOf(kw) > -1 || tagsStr.indexOf(kw) > -1;
+      var matchTag = activeTag === '全部' || tagsStr.indexOf(activeTag.toLowerCase()) > -1;
+      var show = matchKw && matchTag;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    if(visible === 0){
+      toast('没有匹配的作品，换个关键词试试');
+    }
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      activeTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* comments expand */
+  var showMore = document.getElementById('showMoreComments');
+  showMore.addEventListener('click', function(){
+    var extras = document.querySelectorAll('.extra-comment');
+    var hiddenLeft = 0;
+    extras.forEach(function(c){
+      if(c.classList.contains('hidden')){ hiddenLeft++; }
+      c.classList.remove('hidden');
+    });
+    if(hiddenLeft > 0){
+      showMore.textContent = '已展开全部评论';
+      showMore.disabled = true;
+      showMore.style.cursor = 'default';
+      showMore.style.opacity = '.7';
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "极速天堂影视",
+  "url": "https://www.jisutiantang.example/",
+  "description": "极速天堂影视免费观看电影电视剧，提供高清影视在线播放与最新剧集资源推荐，覆盖热门电影、热播电视剧、动漫综艺。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "极速天堂影视",
+    "url": "https://www.jisutiantang.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jisutiantang.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
