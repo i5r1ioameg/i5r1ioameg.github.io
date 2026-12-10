@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太阳基地影院免费观看_太阳基地影院在线资源_太阳基地影院片单推荐</title>
+<meta name="description" content="太阳基地影院免费观看指南，聚合太阳基地影院在线资源、热门片单与观影体验解析，帮你在家中也能轻松享受大屏影院时光。">
+<meta name="keywords" content="太阳基地影院免费观看,太阳基地影院在线资源,太阳基地影院片单">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#e0743a;
+  --brand-dark:#a94d1e;
+  --brand-soft:#fdf1e7;
+  --ink:#22303c;
+  --ink-soft:#4a5a68;
+  --line:#e6e2dc;
+  --bg:#fffdfa;
+  --bg-alt:#f7f4ef;
+  --accent:#2f7d78;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(34,48,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.container{width:min(1120px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem)}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,253,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd6b0,var(--brand) 62%,var(--brand-dark));
+  box-shadow:0 0 0 4px var(--brand-soft);
+  flex:0 0 auto;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:.4rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.94rem;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a:active{outline:2px solid var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:.15rem .3rem .15rem .8rem}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .6rem;font:inherit;cursor:pointer;
+}
+@media (max-width:860px){
+  .menu-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 5vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{display:block;padding:.6rem .5rem}
+  .search-box input{width:6.5rem}
+}
+@media (max-width:520px){
+  .search-box{display:none}
+  .nav-tools .search-box.sm{display:flex;width:100%}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 380px at 78% -10%,#ffe2c9 0%,transparent 62%),
+    linear-gradient(180deg,#fffaf4 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.14em;color:var(--brand-dark);background:var(--brand-soft);border:1px solid #f3d9c4;border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.66rem 1.2rem;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(224,116,58,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.hero-stats div{font-size:.88rem;color:var(--ink-soft)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #f0e6da;background:#fff;
+}
+.hero-art figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fffdf9;border-top:1px solid var(--line)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0d6c2}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#f3ece3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card h3{margin:0;font-size:1.05rem}
+.card .meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.tag{
+  display:inline-block;font-size:.76rem;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.1rem .6rem;border:1px solid #f2dccb;
+}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0}
+.card .actions{margin-top:auto;display:flex;gap:.5rem;padding-top:.7rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .7rem;
+  font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.active{background:var(--brand-soft);border-color:#efcdb4;color:var(--brand-dark);font-weight:600}
+.mini:focus-visible,.btn:focus-visible,nav.main a:focus-visible,.search-box button:focus-visible{outline:3px solid #f0b48a;outline-offset:2px}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .9rem;
+  font:inherit;font-size:.87rem;color:var(--ink-soft);cursor:pointer;
+}
+.chip:hover{border-color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:900px){.feature{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.feature{grid-template-columns:1fr}}
+.feature .item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem}
+.feature .item span{font-size:1.4rem}
+.feature .item h3{font-size:1rem;margin:.5rem 0 .3rem}
+.feature .item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* article */
+.split{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.prose p{color:var(--ink-soft)}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;position:sticky;top:5rem}
+.aside-box h3{font-size:1rem;margin-bottom:.7rem}
+.aside-box ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft)}
+.aside-box li{margin-bottom:.45rem}
+@media (max-width:860px){.aside-box{position:static}}
+
+/* timeline */
+.timeline{border-left:2px solid #f0d9c7;margin-left:.4rem;padding-left:1.4rem;list-style:none}
+.timeline li{position:relative;margin-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.86rem;top:.5rem;width:10px;height:10px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline strong{display:block;color:var(--ink)}
+.timeline span{font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a.open{padding-bottom:1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#2f7d78,#256460);
+  color:#f3fbfa;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;align-items:center;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;margin-bottom:.3rem}
+.cta-band p{color:#dff0ee;margin:0;max-width:36rem}
+.cta-band .btn-primary{background:#fff;color:#256460;box-shadow:none}
+.cta-band .btn-primary:hover{background:#e8f4f2}
+
+/* footer */
+footer.site{background:#1d2a33;color:#c3ccd3;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site a{color:#e8eef2}
+footer.site a:hover{color:#ffd2b3}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid #32424d;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a1ab}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22303c;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);display:none;z-index:90;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-soft)}
+
+.hidden{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="太阳基地影院免费观看 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>太阳基地影院免费观看</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">观影指南</a></li>
+        <li><a href="#library">片单资源</a></li>
+        <li><a href="#features">体验亮点</a></li>
+        <li><a href="#insight">观影解析</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索影片或主题" aria-label="站内搜索影片">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">太阳基地影院 · 在线资源指引</span>
+        <h1 id="heroTitle">太阳基地影院免费观看：一份写给家庭观众的观影手册</h1>
+        <p class="lead">从片单挑选到播放前的设备检查，我们把“太阳基地影院免费观看”这件小事拆开讲清楚：哪些内容适合周末合家欢，哪些题材更适合深夜独享，以及如何用稳定网络和合适屏幕还原出接近厅感的画面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看片单资源</a>
+          <a class="btn btn-ghost" href="#intro">了解观影方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong>大主题片单分区</div>
+          <div><strong>48</strong>部精选资源介绍</div>
+          <div><strong>4K</strong>大屏适配建议</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="家中客厅大屏投影营造太阳基地影院免费观看氛围" loading="eager" width="900" height="563">
+        <figcaption>把客厅灯光调暗一档，太阳基地影院的夜场就开始了。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="introTitle">先弄懂观看节奏，再谈太阳基地影院免费观看</h2>
+        <p>很多观众打开页面就问“看什么”，其实更值得先确定的是“怎么看”。太阳基地影院的片库以剧情、纪录、动画与经典修复见长，不同题材对屏幕尺寸、音量与观看时段的要求并不一样。把节奏排好，太阳基地影院免费观看才不只是点开播放键。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>三个时段，三种选片思路</h3>
+          <p>工作日晚间适合一集篇幅在四十分钟左右的轻剧情或纪录短片，信息密度适中，不影响第二天精神；周末午后可以把动画长片留给家人，孩子看得投入，大人也能在画面里找到细节；深夜则更适合节奏偏慢、对白讲究的作品，戴上耳机，声音层次会明显更清楚。</p>
+          <p>太阳基地影院免费观看的真正门槛不在片源数量，而在选择成本。我们建议每次只准备三到五个候选，按“情绪—时长—屏幕”三个条件过滤，避免在列表里反复滑动二十分钟却什么都没看。</p>
+          <h3>设备与网络的小检查</h3>
+          <p>开播前把浏览器标签页清理到五个以内，投影或电视切换到对应输入源，音量先设到三成再微调。若家中有多人同时上网，优先保证播放设备的带宽，画质会自动稳定在更合适的档位，太阳基地影院免费观看的体验也会更连贯。</p>
+          <p>另外，字幕大小与背景亮度值得提前设定。对中老年观众，字幕调大一号比提高音量更有效；对儿童观众，则建议在白天优先安排动画内容，避免夜间长时间近距离观看。</p>
+        </div>
+        <aside class="aside-box" aria-label="观影准备清单">
+          <h3>开播前 5 项自查</h3>
+          <ul>
+            <li>客厅主灯调暗，保留一盏侧光</li>
+            <li>播放设备与路由保持同一房间</li>
+            <li>备好字幕字号设置，不临时找按钮</li>
+            <li>候选片单控制在 3～5 部</li>
+            <li>儿童观影提前确认内容分级</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="alt" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="libraryTitle">太阳基地影院片单资源：按主题挑选更省心</h2>
+        <p>下面六组主题来自太阳基地影院免费观看场景中最常被问到的方向。每组给出代表性的观看理由与氛围备注，你可以在标签间切换，或用顶部搜索框直接过滤卡片。</p>
+      </div>
+      <div class="chips" role="group" aria-label="片单标签筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="drama" aria-pressed="false">剧情长片</button>
+        <button class="chip" data-cat="doc" aria-pressed="false">纪录影像</button>
+        <button class="chip" data-cat="anime" aria-pressed="false">动画家庭</button>
+        <button class="chip" data-cat="classic" aria-pressed="false">经典修复</button>
+        <button class="chip" data-cat="nature" aria-pressed="false">自然人文</button>
+        <button class="chip" data-cat="city" aria-pressed="false">城市夜色</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部 6 组主题片单。</p>
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="drama" data-keywords="剧情 长片 家庭 情感 太阳基地影院免费观看">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院剧情长片放映画面氛围" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">剧情长片</span>
+            <h3>慢节奏剧情：留给人物的一次呼吸</h3>
+            <p>适合两小时以上的完整夜晚，镜头克制，对白留白多，太阳基地影院免费观看时建议关闭手机通知。</p>
+            <div class="meta"><span>约 118 分钟</span><span>适合独享</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">128</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="纪录 影像 真实 观察 太阳基地影院在线资源">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院纪录影像中的开阔自然场景" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">纪录影像</span>
+            <h3>纪录影像：把注意力交还给真实</h3>
+            <p>观察式拍摄，少了旁白说教，多了现场声。太阳基地影院在线资源里，这类内容最适合午后与家人一起看。</p>
+            <div class="meta"><span>约 86 分钟</span><span>适合全家</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">204</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-keywords="动画 家庭 亲子 太阳基地影院免费观看">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院动画家庭片单的客厅观影场景" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">动画家庭</span>
+            <h3>动画长片：孩子看色彩，大人看心事</h3>
+            <p>画面明快，叙事干净。安排太阳基地影院免费观看时，建议把音量控制在舒适区间，保护小朋友的听力。</p>
+            <div class="meta"><span>约 96 分钟</span><span>亲子友好</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">311</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-keywords="经典 修复 老片 太阳基地影院在线资源">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院经典修复单元的放映厅环境" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">经典修复</span>
+            <h3>经典修复：旧胶片的颗粒也是故事</h3>
+            <p>画幅与颗粒感保留完整。太阳基地影院在线资源中的修复单元，更适合用稍大一点的屏幕观看。</p>
+            <div class="meta"><span>约 132 分钟</span><span>影迷向</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">167</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-keywords="自然 人文 山川 太阳基地影院片单">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院自然人文片单中的山脊与云层" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">自然人文</span>
+            <h3>自然人文：风景之外还有生活</h3>
+            <p>不急着给结论，跟随镜头走一段路。太阳基地影院片单中的这类内容，适合作为周末清晨的第一部。</p>
+            <div class="meta"><span>约 74 分钟</span><span>清晨推荐</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">142</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 夜色 短篇 太阳基地影院免费观看">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=760&q=70" alt="太阳基地影院城市夜色单元的霓虹街景" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">城市夜色</span>
+            <h3>城市夜色：把城市当成一个角色</h3>
+            <p>街灯、雨声与地铁末班车。太阳基地影院免费观看的夜场选片里，这类短片合集最不容易让睡意先到。</p>
+            <div class="meta"><span>约 68 分钟</span><span>夜场推荐</span></div>
+            <div class="actions">
+              <button class="mini like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <strong class="n">189</strong></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hidden" id="emptyTip" style="margin-top:1.4rem;color:var(--ink-soft)">没有匹配到片单，换个关键词试试，例如“动画”或“纪录”。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="featuresTitle">太阳基地影院免费观看的四个体验亮点</h2>
+        <p>我们更愿意把“免费”理解为一种入口，而不是终点。真正让人愿意再次打开页面的，是稳定、清晰、有分寸的观看体验。</p>
+      </div>
+      <div class="feature">
+        <div class="item">
+          <span aria-hidden="true">🎞️</span>
+          <h3>分类清晰</h3>
+          <p>按题材与时长分组，减少滑动成本，让太阳基地影院在线资源一眼可读。</p>
+        </div>
+        <div class="item">
+          <span aria-hidden="true">🔆</span>
+          <h3>大屏友好</h3>
+          <p>版式与图像按比例伸缩，手机、平板、电视浏览器都能保持舒适留白。</p>
+        </div>
+        <div class="item">
+          <span aria-hidden="true">🔈</span>
+          <h3>声音优先</h3>
+          <p>对白清晰的片源优先推荐，建议搭配耳机或外放，细节更容易被听见。</p>
+        </div>
+        <div class="item">
+          <span aria-hidden="true">🌙</span>
+          <h3>时段建议</h3>
+          <p>每部片单标注推荐时段，帮助家庭观众安排太阳基地影院免费观看的时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="split">
+        <div class="prose">
+          <h2 id="insightTitle">观影解析：为什么同部作品在客厅和大屏上观感不同</h2>
+          <p>画面尺寸变化会直接改变观众的注意力分布。手机屏幕上，人眼更容易集中在中近景与字幕；换到两米开外的电视，边缘信息重新进入视野，构图里的空白与背景细节才开始发挥作用。太阳基地影院免费观看的片单因此会标注“近屏”与“远屏”两种建议，用最简单的提示减少试错。</p>
+          <h3>声音是另一半画面</h3>
+          <p>很多家庭观影习惯把声音当配角，但在太阳基地影院在线资源里，环境声往往承担了交代空间关系的任务。客厅空间开阔，低频容易散掉，把扬声器稍微靠近墙角，或者把投影设备居中摆放，都能让对白更往前站一步。</p>
+          <h3>片单不是越长越好</h3>
+          <p>面对太阳基地影院片单，最有效的做法是先确定今晚能投入多少时间，再按剩余时间倒推选择。六十分钟以内选短片合集，九十分钟左右选动画或纪录，两小时以上再考虑剧情长片。顺序反过来，往往会在列表中迷失。</p>
+        </div>
+        <aside class="aside-box" aria-label="近期观影提示">
+          <h3>近期观影提示</h3>
+          <ul>
+            <li>12 月夜场片单已更新，城市题材新增 3 部</li>
+            <li>冬季干燥，投影前检查散热口灰尘</li>
+            <li>亲子场建议提前十分钟调好字幕</li>
+            <li>耳机观影可尝试关闭系统音效增强</li>
+            <li>长片观看中途安排一次起身活动</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">太阳基地影院动态与片单更新</h2>
+        <p>以下是近期与太阳基地影院免费观看相关的整理，包含片单节奏、设备建议与观众反馈，帮助你在下一次打开页面前心里有数。</p>
+      </div>
+      <div class="grid-2">
+        <div class="prose">
+          <h3>冬季片单节奏调整</h3>
+          <p>进入十二月，天黑得更早，晚间观影的启动时间整体提前。太阳基地影院在线资源的夜场入口把“短片合集”放到更靠前的位置，方便观众在十点前结束观看。同时，纪录单元的推荐语更强调时长与画面稳定性，减少因节奏过慢导致的中途退出。</p>
+          <h3>设备与画质反馈</h3>
+          <p>近期观众反馈中，最多的一类问题是“画面偏暗”。多数情况来自客厅主灯未关或屏幕亮度设置过低，而不是片源本身。建议在太阳基地影院免费观看前把环境光降到能看清遥控器按键的程度，再根据片源手动微调对比度，通常就能解决。</p>
+          <h3>观众留言里的好问题</h3>
+          <p>有观众问：为什么同一部片在手机和电视上字幕位置看起来不同？这通常与播放器的画面比例适配有关。把比例切换回原始画幅，再调整字幕边距，观看体验会稳定很多。类似的小问题，我们整理进了下方的问答区域。</p>
+        </div>
+        <div>
+          <ol class="timeline">
+            <li><strong>12 月上旬</strong><span>城市夜色短片合集上新，标注夜场推荐时段。</span></li>
+            <li><strong>12 月中旬</strong><span>经典修复单元补充画幅说明，方便大屏适配。</span></li>
+            <li><strong>12 月下旬</strong><span>动画家庭片单增加亲子观影提示与音量建议。</span></li>
+            <li><strong>持续更新</strong><span>自然人文单元按季节整理观看顺序，减少选择成本。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">太阳基地影院免费观看常见问答</h2>
+        <p>把观众最常问的几件事集中回答，点击问题即可展开。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">太阳基地影院免费观看需要准备什么设备？</button>
+        <div class="faq-a">一台能正常浏览网页的设备即可，手机、平板、笔记本或电视浏览器都行。若追求更好的大屏体验，建议外接显示设备并保持网络稳定，观看前把系统音量调到适中档位。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上看太阳基地影院在线资源，字幕太小怎么办？</button>
+        <div class="faq-a">优先使用播放器自带的字幕字号设置，而不是放大整个页面。部分浏览器支持全屏后单独调整字幕比例，开启后对白会更易读，也不容易遮挡画面主体。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片单里的推荐时段是固定的吗？</button>
+        <div class="faq-a">不是。推荐时段只是基于时长与节奏给出的参考，你可以按自己的作息调整。太阳基地影院片单的目的是减少选择成本，而不是限制观看安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">家人一起看时，怎样避免内容不合口味？</button>
+        <div class="faq-a">先看标签与时长，再决定是否一起观看。动画家庭与自然人文两组通常更适合多人同看；剧情长片和经典修复更适合愿意安静投入的观众。提前沟通十分钟，往往能避免中途换片。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看过程中画面偶尔变暗，是片源问题吗？</button>
+        <div class="faq-a">多数情况与网络波动或环境光有关。可以先关闭客厅主灯、检查播放设备的省电设置，再观察是否仍有变化。若只在某些片源出现，则更可能是画面本身的调色风格。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何保存喜欢的片单方便下次查看？</button>
+        <div class="faq-a">卡片上的收藏按钮可以切换状态，收藏后会保留在本次浏览中；复制链接则适合把片单分享给家人。把常看的主题记在便签里，也是简单有效的办法。</div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">今晚就从一张片单开始</h2>
+          <p>调暗灯光，选一部时长合适的作品，太阳基地影院免费观看的体验其实很简单。</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>太阳基地影院免费观看</h3>
+        <p>关注家庭观影体验的内容指引站点，整理片单、时段建议与设备小贴士，帮助观众更从容地安排每一次观看。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">观影指南</a></li>
+          <li><a href="#library">片单资源</a></li>
+          <li><a href="#features">体验亮点</a></li>
+          <li><a href="#insight">观影解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#library">太阳基地影院在线资源</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 太阳基地影院免费观看 · 内容仅供观影参考</span>
+      <span>页面内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+  var activeQuery = '';
+
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !activeQuery || text.indexOf(activeQuery) !== -1;
+      var ok = catOk && qOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('hidden', shown !== 0);
+    if(activeQuery){
+      hint.textContent = '搜索“' + activeQuery + '”，找到 ' + shown + ' 组相关片单。';
+    }else{
+      hint.textContent = activeCat === 'all'
+        ? '当前显示全部 ' + shown + ' 组主题片单。'
+        : '当前显示「' + (document.querySelector('.chip[aria-pressed="true"]').textContent) + '」标签下 ' + shown + ' 组片单。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    activeQuery = (searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    if(activeQuery){
+      showToast('已按关键词过滤片单');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.firstChild.textContent = '♡';
+        numEl.textContent = String(n - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.firstChild.textContent = '♥';
+        numEl.textContent = String(n + 1);
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+      btn.classList.toggle('active', !active);
+      btn.textContent = active ? '☆ 收藏' : '★ 已收藏';
+      showToast(active ? '已取消收藏' : '已加入收藏，下次来访可快速找到');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.href.split('#')[0];
+      function done(){
+        btn.classList.add('active');
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.classList.remove('active'); btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = link; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta); done();
+        }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      }
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {title: document.title, url: window.location.href.split('#')[0]};
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(data.url).then(function(){
+          showToast('分享链接已复制，可发给家人朋友');
+        });
+      }else{
+        showToast('请直接复制浏览器地址栏链接进行分享');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.classList.remove('open');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 32 + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "太阳基地影院免费观看",
+      "alternateName": "太阳基地影院",
+      "url": "https://example-sunbase-cinema.com/",
+      "inLanguage": "zh-CN",
+      "description": "太阳基地影院免费观看指南，聚合在线资源、主题片单与观影体验解析。"
+    },
+    {
+      "@type": "Brand",
+      "name": "太阳基地影院免费观看",
+      "description": "面向家庭观众的观影内容指引品牌，关注片单挑选、时段安排与设备适配。",
+      "slogan": "把客厅灯光调暗一档，太阳基地影院的夜场就开始了。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "太阳基地影院免费观看需要准备什么设备？",
+          "acceptedAnswer": {"@type": "Answer", "text": "一台能正常浏览网页的设备即可，手机、平板、笔记本或电视浏览器都行，建议保持网络稳定并调整好音量。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机上看太阳基地影院在线资源，字幕太小怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "优先使用播放器自带的字幕字号设置，而不是放大整个页面，全屏后单独调整字幕比例更易读。"}
+        },
+        {
+          "@type": "Question",
+          "name": "片单里的推荐时段是固定的吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不是，推荐时段只是基于时长与节奏给出的参考，可以按自己的作息调整。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
